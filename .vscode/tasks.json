@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Open new terminal",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoExit"
+			],
+			"isBackground": true
+		}
+	]
+}
